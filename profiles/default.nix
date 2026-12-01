@@ -54,7 +54,6 @@ let
           name = "Helium Policies";
           settings = {
             # Close the ways around the extensions.
-            IncognitoModeAvailability = 1; # disabled
             BrowserGuestModeEnabled = false;
             BrowserAddPersonEnabled = false;
 
