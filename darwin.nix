@@ -260,6 +260,7 @@ in
       "acsandmann/tap/rift" # tiling WM; not in nixpkgs, run by home.nix
       "ffmpeg"
       "mas" # installs masApps below
+      "huggingface-cli"
     ];
 
     casks = [
