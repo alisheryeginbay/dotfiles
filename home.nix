@@ -462,7 +462,8 @@ in
         ";gh" = "https://github.com/alisheryeginbay";
         ";em" = gitEmail;
         ";x" = "https://x.com/alisheryeginbay";
-        ";aisk" = "https://aisafetykz.org";
+        ";aisk.web" = "https://aisafetykz.org";
+        ";aisk.li" = "https://linkedin.com/company/ai-safety-kz";
       }
       ++ [
         {
