@@ -452,7 +452,9 @@ in
 
   # Espanso text expansion (installed by Homebrew in darwin.nix, so the
   # Accessibility grant survives updates). JSON is valid YAML.
-  xdg.configFile."espanso/config/default.yml".text = builtins.toJSON { };
+  xdg.configFile."espanso/config/default.yml".text = builtins.toJSON {
+    search_shortcut = "off"; # frees Option+Space for Todoist
+  };
   xdg.configFile."espanso/match/base.yml".text = builtins.toJSON {
     matches =
       lib.mapAttrsToList (trigger: replace: { inherit trigger replace; }) {

@@ -146,7 +146,7 @@ move = "Alt + Shift"
 
 # Floating / fullscreen
 "Alt + Shift + Space" = { toggle_window_floating = { center = true } }
-"Alt + Space" = "toggle_focus_floating"
+"Alt + Ctrl + Space" = "toggle_focus_floating"
 "Alt + F" = "toggle_fullscreen_within_gaps"
 "Alt + Shift + F" = "toggle_fullscreen"
 
