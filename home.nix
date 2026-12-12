@@ -464,6 +464,7 @@ in
         ";x" = "https://x.com/alisheryeginbay";
         ";aisk.web" = "https://aisafetykz.org";
         ";aisk.li" = "https://linkedin.com/company/ai-safety-kz";
+        ";aisk.ig" = "https://instagram.com/aisafetykz";
       }
       ++ [
         {
