@@ -28,7 +28,8 @@ return {
       {
         '<leader>z',
         function()
-          Snacks.zen()
+          -- Passed here, not in opts, so it replaces the default toggles.
+          Snacks.zen({ toggles = {} })
         end,
         desc = 'Toggle zen mode',
       },
@@ -50,11 +51,16 @@ return {
       explorer = { enabled = true, replace_netrw = false },
       -- Persistent per-cwd scratch buffers in a float.
       scratch = { enabled = true },
-      -- Centered distraction-free window; zoom just maximizes.
+      -- Centered narrow window only; zoom just maximizes.
       zen = {
         enabled = true,
-        -- Opaque backdrop in the Normal bg instead of a see-through black tint.
-        win = { backdrop = { transparent = false, blend = 99 } },
+        -- Keep statusline and tabline as they are.
+        show = { statusline = true, tabline = true },
+        win = {
+          width = 80,
+          -- Opaque backdrop in the Normal bg instead of a see-through black tint.
+          backdrop = { transparent = false, blend = 99 },
+        },
       },
       picker = {
         sources = {
